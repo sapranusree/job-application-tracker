@@ -40,3 +40,8 @@ job-tracker/
 │   └── package.json
 ├── .gitignore
 └── README.md
+CodeZero Documented Tasks
+1.**Caught 'backend/.env' in Git Tree:**I checked my first commit in CodeZero's Git Tree and found out that the 'backend/.env' was uploaded with my project. I removed it from Git Tracking using the'git rm --cached backend,/env', updated the './gitignore', and pushed the fix. I also checked Git Treeagain to make sure it showed 'D backend/.env'.
+**Checked commit history and sync:** I used the commit graph in Git Tree to confirm thatmy local 'main'branch method'origin/main; and to double -check that the screenshots commit only added screenshots/dashboard.png and screenshots/applications.png'
+**Tested CodeZero Chat:**I tried to ask CodeZero Chat to review my 'backend/controllers/applicationController.js', and it showed that the default Copilot provided needs the github Copilot CLI installed and signed on my system.
+**Checked functions, Graph, and tasks tab:**I opened these three tabs to inspect my project structure and saw that the repository was still waiting to be indexed. There were 0 nodes, 0 edges in graph. Nothing was listed under Functions or Tasks  
